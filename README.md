@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Farnaz Zarrabi! 👋🏻</h1>
+<h1 align="center">Hi there, I'm Farnaz Zarrabi!</h1>
 
 <p align="center">
   <code>Farnyx</code> — my name behind the code.
